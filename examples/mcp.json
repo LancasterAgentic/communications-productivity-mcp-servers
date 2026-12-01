@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "slack": {
+      "url": "https://api.universalmcp.app/mcp/slack"
+    },
+    "zoom": {
+      "url": "https://api.universalmcp.app/mcp/zoom"
+    },
+    "microsoft-word": {
+      "url": "https://api.universalmcp.app/mcp/microsoft-word"
+    }
+  }
+}

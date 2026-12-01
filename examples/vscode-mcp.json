@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "slack": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/slack"
+    },
+    "zoom": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/zoom"
+    },
+    "microsoft-word": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/microsoft-word"
+    }
+  }
+}
