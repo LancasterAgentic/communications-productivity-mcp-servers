@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Communications & Productivity by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/communications-productivity/](https://lancasteragentic.github.io/communications-productivity/) and live at [https://universalmcp.app/category/collaboration-and-productivity](https://universalmcp.app/category/collaboration-and-productivity):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Team Messaging, Channels & Internal Comms](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/team-messaging-chat-mcp-servers.md)** | 371 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/team-messaging-chat/) |
+| **[Video Conferencing, Meetings & Webinars](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/video-conferencing-webinars-mcp-servers.md)** | 313 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/video-conferencing-webinars/) |
+| **[Business VoIP, Cloud Phone & SMS Lines](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/business-voip-cloud-phone-mcp-servers.md)** | 106 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/business-voip-cloud-phone/) |
+| **[Calendar & Online Appointment Scheduling](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/calendar-appointment-scheduling-mcp-servers.md)** | 648 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/calendar-appointment-scheduling/) |
+| **[Document Collaboration, PDFs & eSignature](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/document-esignature-pdf-mcp-servers.md)** | 1,415 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/document-esignature-pdf/) |
+| **[Cloud Storage, File Sync & Digital Asset Management](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/cloud-storage-file-sharing-mcp-servers.md)** | 154 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/cloud-storage-file-sharing/) |
+| **[Company Wikis, Notes & Internal Knowledge](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/notes-wikis-knowledge-mcp-servers.md)** | 261 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/notes-wikis-knowledge/) |
+| **[Email Clients, Shared Inboxes & Productivity](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/email-clients-shared-inbox-mcp-servers.md)** | 264 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/email-clients-shared-inbox/) |
+| **[Async Video, Screen Recording & Demos](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/screen-recording-async-video-mcp-servers.md)** | 168 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/screen-recording-async-video/) |
+| **[Design, Whiteboards & Visual Diagramming](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/digital-whiteboards-diagrams-mcp-servers.md)** | 134 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/digital-whiteboards-diagrams/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Communications & Productivity Software Integrations
 
 | Software | Category | Description | Connect |
