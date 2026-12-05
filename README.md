@@ -1,15 +1,15 @@
-# Communications & Productivity MCP Servers for ChatGPT, Claude & Gemini (3,276 Software Tools)
+# Communications & Productivity MCP Servers for ChatGPT, Claude & Gemini (3,776 Software Tools)
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/LICENSE)
 
-Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **3,276 team collaboration, messaging, email, docs, scheduling, and productivity software** over stateless remote Streamable HTTP MCP.
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **3,776 team collaboration, messaging, email, docs, scheduling, and productivity software** over stateless remote Streamable HTTP MCP.
 
-Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,877** clean deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **195,884** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Catalog (167,877 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Website & Full Catalog (195,884 Tools):** [https://universalmcp.app](https://universalmcp.app)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
@@ -17,26 +17,6 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 - **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
-
-<!-- START:BUSINESS_SUBCATEGORIES -->
-## Browse Communications & Productivity by Business Sub-Category (10 Niche Guides)
-
-Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/communications-productivity/](https://lancasteragentic.github.io/communications-productivity/) and live at [https://universalmcp.app/category/collaboration-and-productivity](https://universalmcp.app/category/collaboration-and-productivity):
-
-| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
-|---|---:|---|
-| **[Team Messaging, Channels & Internal Comms](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/team-messaging-chat-mcp-servers.md)** | 371 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/team-messaging-chat/) |
-| **[Video Conferencing, Meetings & Webinars](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/video-conferencing-webinars-mcp-servers.md)** | 313 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/video-conferencing-webinars/) |
-| **[Business VoIP, Cloud Phone & SMS Lines](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/business-voip-cloud-phone-mcp-servers.md)** | 106 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/business-voip-cloud-phone/) |
-| **[Calendar & Online Appointment Scheduling](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/calendar-appointment-scheduling-mcp-servers.md)** | 648 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/calendar-appointment-scheduling/) |
-| **[Document Collaboration, PDFs & eSignature](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/document-esignature-pdf-mcp-servers.md)** | 1,415 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/document-esignature-pdf/) |
-| **[Cloud Storage, File Sync & Digital Asset Management](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/cloud-storage-file-sharing-mcp-servers.md)** | 154 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/cloud-storage-file-sharing/) |
-| **[Company Wikis, Notes & Internal Knowledge](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/notes-wikis-knowledge-mcp-servers.md)** | 261 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/notes-wikis-knowledge/) |
-| **[Email Clients, Shared Inboxes & Productivity](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/email-clients-shared-inbox-mcp-servers.md)** | 264 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/email-clients-shared-inbox/) |
-| **[Async Video, Screen Recording & Demos](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/screen-recording-async-video-mcp-servers.md)** | 168 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/screen-recording-async-video/) |
-| **[Design, Whiteboards & Visual Diagramming](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/industries/digital-whiteboards-diagrams-mcp-servers.md)** | 134 | [Docs Page](https://lancasteragentic.github.io/communications-productivity/digital-whiteboards-diagrams/) |
-
-<!-- END:BUSINESS_SUBCATEGORIES -->
 
 ## Featured Communications & Productivity Software Integrations
 
@@ -60,26 +40,28 @@ Jump straight to curated sub-industry MCP guides with real-world buyer prompts, 
 
 ---
 
-## Browse All 3,276 Communications & Productivity MCP Servers (14 Shards)
+## Browse All 3,776 Communications & Productivity MCP Servers (16 Shards)
 
-Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints via crawlable `/blob/main/` links without truncation:
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards linked directly via `/blob/main/stacks/part-*.md` so GitHub and search crawlers index 100% of endpoints without truncation:
 
 | Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
 |---|---:|---|---:|---|
-| **Part 001** | 237 | `#One` to `BaseShot` | 60.1 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-001.md) |
-| **Part 002** | 239 | `BasicOps` to `CleanPDF Invoice` | 60.2 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-002.md) |
-| **Part 003** | 234 | `CleanRanking` to `Digitizeme` | 60.2 KB | [Browse 234 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-003.md) |
-| **Part 004** | 239 | `Digiwall` to `EteSync` | 60.3 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-004.md) |
-| **Part 005** | 239 | `Etherpad` to `GitBook` | 60.2 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-005.md) |
-| **Part 006** | 238 | `GitMind` to `ivCAMPUS` | 60.3 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-006.md) |
-| **Part 007** | 237 | `IXXO Hub` to `MediaSilo` | 60.2 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-007.md) |
-| **Part 008** | 240 | `MediaWiki` to `Notera` | 60.3 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-008.md) |
-| **Part 009** | 238 | `Notes AI` to `PdfTableKit` | 60.4 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-009.md) |
-| **Part 010** | 237 | `PDFTagFix` to `RecoveryOS` | 60.2 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-010.md) |
-| **Part 011** | 236 | `Recycle bin+` to `SKU Clear` | 60.3 KB | [Browse 236 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-011.md) |
-| **Part 012** | 237 | `Skyfiles` to `TeamNote` | 60.2 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-012.md) |
-| **Part 013** | 237 | `TeamsDashboard` to `Vite` | 60.1 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-013.md) |
-| **Part 014** | 188 | `Vithanco` to `Zush` | 47.3 KB | [Browse 188 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-014.md) |
+| **Part 001** | 239 | `#One` to `Aveela` | 60.4 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-001.md) |
+| **Part 002** | 241 | `Averixor Cloud` to `Ceipal` | 60.7 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-002.md) |
+| **Part 003** | 238 | `CellySheets` to `CstWeave` | 60.7 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-003.md) |
+| **Part 004** | 240 | `CubbyDrop` to `DokuVio` | 60.6 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-004.md) |
+| **Part 005** | 240 | `Dolcenota` to `FileShot` | 60.6 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-005.md) |
+| **Part 006** | 243 | `FileSplash` to `GTD Fast` | 60.7 KB | [Browse 243 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-006.md) |
+| **Part 007** | 240 | `GTimeReport` to `Jibby` | 60.6 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-007.md) |
+| **Part 008** | 241 | `Jinear` to `MarkDeck` | 60.5 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-008.md) |
+| **Part 009** | 240 | `Markdown Viewer Online` to `NeetoRecord` | 60.6 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-009.md) |
+| **Part 010** | 241 | `NeoBox` to `Parsidate` | 60.6 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-010.md) |
+| **Part 011** | 239 | `Parsio` to `PromptQuo` | 60.7 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-011.md) |
+| **Part 012** | 239 | `PromptRizz` to `ScheduMing` | 60.6 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-012.md) |
+| **Part 013** | 239 | `SchemaSeek` to `Speechable` | 60.6 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-013.md) |
+| **Part 014** | 239 | `Speechyou` to `Tilkee` | 60.5 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-014.md) |
+| **Part 015** | 240 | `TillyBoard` to `VSDEL` | 60.6 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-015.md) |
+| **Part 016** | 177 | `VSM (Virtual Service Management)` to `Élitefile Keeper` | 44.6 KB | [Browse 177 Tools](https://github.com/LancasterAgentic/communications-productivity-mcp-servers/blob/main/stacks/part-016.md) |
 
 ---
 
